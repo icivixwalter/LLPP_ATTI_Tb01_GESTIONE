@@ -1,0 +1,25 @@
+# LLPP_ATTI_Tb01Qry01_01_Gestione_UPDATE_OggettoAtto_s.md
+
+## Note
+	Query di aggiornamento del campo oggetto_s cioè dell'oggetto a 255 caratteri che 
+	corrisponde esattamente all'oggetto dell'atto amministrativo, Delibera, Determina
+	Ordinanza ed altro
+	Rimane in vigore oggetto esteso con il campo Oggetto_m ad uso interno
+	La query si trova in questo db:
+	c:\GESTIONI\GESTIONE_LLPP\25_GESTIONE_LLPP\LLPP_ARCHIVI_MDB\LLPP_ATTI_GESTIONE\MDB\
+	LLPP_ATTI_Tb01_GESTIONE.mdb
+
+	Per visualizzare il file in mardk down questi sono i comandi:
+		ctrl+p
+
+
+
+
+
+## SCHEMA
+	UPDATE 
+		LLPP_ATTI_Tb01_Gestione 
+			SET LLPP_ATTI_Tb01_Gestione.OggettoAtto_s = [LLPP_ATTI_Tb01_Gestione].[OggettoAtto_m]
+			WITH OWNERACCESS OPTION;
+
+
